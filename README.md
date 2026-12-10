@@ -6,7 +6,7 @@
 как единое целое, а не как совокупность отдельных частей.
 
 ## Скриншот макета
-![](../images/design.png)
+![](./images/design.png)
 
 ## [Ссылка на макет &rarr;](https://www.figma.com/design/Yg5IFeWSyl6Js98kWROjVP/4-спринт.-Проектная--работа?node-id=0-1&p=f&clckid=5e412dd8)
 ## [Ссылка на сайт проектной работы &rarr;](https://garikstepanov.github.io/zakrivayuschiy-teg-f/)
