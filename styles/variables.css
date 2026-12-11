@@ -1,8 +1,8 @@
 :root {
   --main-font: "Inter", sans-serif;
-  --accent-font: "PressStart2P", "Courier New", monospace;
+  --accent-font: "PressStart2P", fantasy, monospace;
   --main-font-weight: 400;
-  --heading-font-weight: 700;
+  --heading-font-weight: 785;
   --background-image:
         repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),
         repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px),
@@ -12,5 +12,5 @@
   --color-ink: #000;
   --label-stroke-color: #fff;
   --color-button: #fff;
-  --animation-fill-color: #FF0000;
+  --animation-fill-color: #ff0000;
 }
